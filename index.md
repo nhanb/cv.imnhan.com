@@ -6,11 +6,12 @@
 - FOSS: <https://github.com/nhanb>
 - Web version: <https://cv.imnhan.com>
 - PDF version: [BuiThanhNhan.pdf][pdf]
+- Source: <https://github.com/nhanb/cv.imnhan.com>
 
 I'm a senior software engineer specialized in **web development** with a
 strong focus on the backend and **DevOps**.
 
-I have more than 10 years of experience working in a variety of environments:
+I have over 10 years of experience working in a variety of environments:
 outsource and product startups, remote and on-site, with international teams
 across multiple time zones.
 
@@ -29,6 +30,16 @@ evaluate interesting emerging technologies.
   [woodworking][pad].
 
 ## Experience
+
+### [PERSUIT][ps]
+
+#### Senior Software Engineer (01/2026 -- 06/2026)
+- Worked on integrating Apperio -- a recently acquired billing management SaaS --
+  into the existing PERSUIT legal tech process product:
+    - Converted existing Django web pages into proper APIs to be consumed by the
+      PERSUIT web app.
+- Technologies: **Python**, **TypeScript**, **React**, **Django REST Framework**,
+  **Postgres**, **Docker**.
 
 ### [MODEC][modec]
 
@@ -89,9 +100,6 @@ evaluate interesting emerging technologies.
 - Performed pair programming and applied rigorous Test-Driven Development.
 - Technologies: **Python**, **JavaScript**, **React/Redux**, **Django REST
   Framework**, **Ansible**.
-
-
-<div style="page-break-before: always; margin-top: 12pt;"></div>
 
 ### [Cogini][cog]
 
@@ -165,7 +173,6 @@ evaluate interesting emerging technologies.
 
 ## Miscellaneous
 
-- Source: <https://github.com/nhanb/cv.imnhan.com/>
 - References available upon request
 
 :::
@@ -174,6 +181,7 @@ evaluate interesting emerging technologies.
 :::
 
 [insp]: https://inspectorio.com/
+[ps]: https://www.persuit.com/
 [pp]: https://www.parcelperform.com/
 [pm]: https://www.parcelmonitor.com/
 [la]: https://lockeralliance.net/

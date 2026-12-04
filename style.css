@@ -100,7 +100,7 @@ h4 {
   padding-left: 2rem;
 }
 
-@media (max-width: 30rem) {
+@media (max-width: 35rem) {
   header + ul {
     margin: 0.5rem 0 1rem 0;
     width: fit-content;
