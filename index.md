@@ -2,11 +2,10 @@
 - Gender: Male
 - Location: HCMC, Vietnam
 - Blog: <https://hi.imnhan.com>
-- Email: <hi@imnhan.com>
+- Email: <jobs@imnhan.com>
 - FOSS: <https://github.com/nhanb>
 - Web version: <https://cv.imnhan.com>
 - PDF version: [BuiThanhNhan.pdf][pdf]
-- Source: <https://github.com/nhanb/cv.imnhan.com>
 
 I'm a senior software engineer specialized in **web development** with a
 strong focus on the backend and **DevOps**.
@@ -22,7 +21,7 @@ evaluate interesting emerging technologies.
 - **Professional experience**: Git, Python, JavaScript, TypeScript, HTML, CSS,
   PostgreSQL, Django, Django REST Framework, Docker, Docker Compose, React,
   AWS, GCP, Microsoft Azure, Ansible, Kafka, Redis, REST APIs, GitHub, GitLab,
-  GitLab CI, Datadog, Sentry, AWS Lambda.
+  GitLab CI, Datadog, Sentry, AWS Lambda, Claude Code.
 - **Casual experience** (through hobby projects): Zig, Tcl/Tk, Tkinter, Go,
   SQLite, Flask, GitHub Actions, SourceHut, Nginx, Caddy, systemd, SDL3,
   Makefiles, pyinfra, Tailscale, cross-platform desktop GUI programming, socket
@@ -38,6 +37,7 @@ evaluate interesting emerging technologies.
   into the existing PERSUIT legal tech process product:
     - Converted existing Django web pages into proper APIs to be consumed by the
       PERSUIT web app.
+    - Made reasonable use of AI code assistant, namely Claude Code.
 - Technologies: **Python**, **TypeScript**, **React**, **Django REST Framework**,
   **Postgres**, **Docker**.
 
@@ -59,6 +59,20 @@ evaluate interesting emerging technologies.
       architectural decisions and effort estimation.
 - Technologies: **Python**, **TypeScript**, **React**, **Django REST Framework**,
   **Postgres**, **Docker**, **Microsoft Azure Cloud**.
+
+### [right® education][re]
+
+#### Part-time Fullstack Software Engineer (11/2023 -- 10/2025)
+- Software Engineer #1, designed and implemented an LLM-powered English language
+accessment SaaS from scratch.
+    - Mixed usage of traditional NLP techniques using NLTK/spaCy and modern LLMs:
+      Claude, GPT, Deepseek.
+    - Implemented metered API access for customers with documentation that stays
+      in sync with code.
+    - Implemented distributed workers system to enable convenient addition/removal
+      of extra compute power for heavy local NLP tasks.
+- Technologies: **Claude**, **GPT**, **Deepseek**, **NLTK**, **spaCy**,
+  **Django REST Framework**.
 
 ### [Inspectorio][insp]
 
@@ -174,6 +188,7 @@ evaluate interesting emerging technologies.
 ## Miscellaneous
 
 - References available upon request
+- Source: <https://github.com/nhanb/cv.imnhan.com>
 
 :::
 
@@ -183,6 +198,7 @@ evaluate interesting emerging technologies.
 [insp]: https://inspectorio.com/
 [ps]: https://www.persuit.com/
 [pp]: https://www.parcelperform.com/
+[re]: https://right.edu.vn/
 [pm]: https://www.parcelmonitor.com/
 [la]: https://lockeralliance.net/
 [ea]: https://www.eastagile.com/
