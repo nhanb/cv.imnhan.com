@@ -30,6 +30,20 @@ evaluate interesting emerging technologies.
 
 ## Experience
 
+### [right® education][re]
+
+#### Cofounder & Solutions Architect (part-time 11/2023 -- present)
+- Designed and implemented an LLM-powered English language accessment SaaS from
+  scratch.
+    - Mixed usage of traditional NLP techniques using NLTK/spaCy and modern LLMs:
+      Claude, GPT, Deepseek.
+    - Implemented metered API access for customers with documentation that stays
+      in sync with code.
+    - Implemented distributed workers system to trivially scale compute power
+      for heavy local NLP tasks.
+- Technologies: **Claude**, **GPT**, **Deepseek**, **NLTK**, **spaCy**,
+  **Django REST Framework**.
+
 ### [PERSUIT][ps]
 
 #### Senior Software Engineer (01/2026 -- 06/2026)
@@ -59,20 +73,6 @@ evaluate interesting emerging technologies.
       architectural decisions and effort estimation.
 - Technologies: **Python**, **TypeScript**, **React**, **Django REST Framework**,
   **Postgres**, **Docker**, **Microsoft Azure Cloud**.
-
-### [right® education][re]
-
-#### Part-time Fullstack Software Engineer (11/2023 -- 10/2025)
-- Software Engineer #1, designed and implemented an LLM-powered English language
-accessment SaaS from scratch.
-    - Mixed usage of traditional NLP techniques using NLTK/spaCy and modern LLMs:
-      Claude, GPT, Deepseek.
-    - Implemented metered API access for customers with documentation that stays
-      in sync with code.
-    - Implemented distributed workers system to enable convenient addition/removal
-      of extra compute power for heavy local NLP tasks.
-- Technologies: **Claude**, **GPT**, **Deepseek**, **NLTK**, **spaCy**,
-  **Django REST Framework**.
 
 ### [Inspectorio][insp]
 
